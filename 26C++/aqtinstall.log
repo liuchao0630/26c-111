@@ -1,0 +1,2 @@
+2026-06-01 18:23:03,822 - aqt.helper - DEBUG - helper 114708 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt6_683/qt6_683/Updates.xml.sha256
+2026-06-01 18:23:22,626 - aqt.helper - DEBUG - helper 114276 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt6_682/qt6_682/Updates.xml.sha256
